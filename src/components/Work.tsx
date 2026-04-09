@@ -1,8 +1,8 @@
 import "./styles/Work.css";
 import WorkImage from "./WorkImage";
 import { useEffect } from "react";
-import gsap from "gsap-trial";
-import { ScrollTrigger } from "gsap-trial/ScrollTrigger";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 const Work = () => {
   useEffect(() => {
