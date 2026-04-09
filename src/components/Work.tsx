@@ -71,7 +71,7 @@ const Work = () => {
               name: "Customer Insights Dashboard",
               category: "Data Analysis",
               tools: "Data cleaning, transformation, Power BI dashboards, Excel reports",
-              image: "/images/next2.webp",
+              image: "/images/customer-insights.webp",
             },
           ].map((project, index) => (
             <div className="work-box" key={index}>

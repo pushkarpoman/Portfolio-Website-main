@@ -42,7 +42,13 @@ const Navbar = () => {
   return (
     <>
       <div className="header">
-        <a href="/#" className="navbar-title" data-cursor="disable">
+        <a
+          href="https://www.linkedin.com/in/pushkar-poman-b05082307"
+          target="_blank"
+          rel="noreferrer"
+          className="navbar-title"
+          data-cursor="disable"
+        >
           Logo
         </a>
         <a
