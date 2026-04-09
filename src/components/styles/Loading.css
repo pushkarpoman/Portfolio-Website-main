@@ -194,9 +194,32 @@
   color: var(--backgroundColor);
 }
 .loader-title {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   font-weight: 700;
   font-size: 14px;
   letter-spacing: 0.2px;
+  text-decoration: none;
+}
+.loader-logo-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 42px;
+}
+.loader-logo-code {
+  color: #bcc49a;
+  font-size: 28px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -2px;
+  opacity: 0.92;
+  background:
+    linear-gradient(135deg, #69714d 0%, #b2bb87 35%, #4e5a3d 68%, #0b080c 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 @keyframes blink {
   0% {
@@ -352,6 +375,9 @@
   .loader-title {
     font-size: 16px;
   }
+  .loader-logo-code {
+    font-size: 32px;
+  }
 }
 @media only screen and (min-width: 1200px) {
   .loading-header {
@@ -359,5 +385,8 @@
   }
   .loader-title {
     font-size: 18px;
+  }
+  .loader-logo-code {
+    font-size: 36px;
   }
 }

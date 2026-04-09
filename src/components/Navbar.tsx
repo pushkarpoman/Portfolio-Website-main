@@ -43,13 +43,14 @@ const Navbar = () => {
     <>
       <div className="header">
         <a
-          href="https://www.linkedin.com/in/pushkar-poman-b05082307"
-          target="_blank"
-          rel="noreferrer"
+          href="/#"
           className="navbar-title"
           data-cursor="disable"
+          aria-label="Go to home page"
         >
-          Logo
+          <span className="navbar-logo-mark" aria-hidden="true">
+            <span className="navbar-logo-code">&lt;/&gt;</span>
+          </span>
         </a>
         <a
           href="mailto:pushkarpoman10@gmail.com"
